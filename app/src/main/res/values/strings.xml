@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusNet</string>
+    <string name="app_subtitle">نت التطبيق الحالي</string>
+
+    <!-- Foreground notification (Phase 1) -->
+    <string name="vpn_notification_channel_name">حماية FocusNet</string>
+    <string name="vpn_notification_channel_description">يعرض التطبيق المسموح له بالإنترنت حالياً</string>
+    <string name="vpn_notification_all_blocked">الإنترنت متوقف على كل التطبيقات</string>
+    <string name="vpn_notification_allowed_format">مسموح حالياً: %1$s</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_whitelist">الاستثناءات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home screen -->
+    <string name="home_action_start">تفعيل الحماية</string>
+    <string name="home_action_stop">إيقاف الحماية</string>
+    <string name="home_status_active">الحماية مفعّلة</string>
+    <string name="home_status_inactive">الحماية متوقفة</string>
+    <string name="home_allowed_app_label">التطبيق المسموح حالياً</string>
+    <string name="home_no_app_allowed">مغلق: لا يوجد تطبيق مسموح حالياً</string>
+    <string name="home_permissions_title">صلاحيات مطلوبة للاستقرار الكامل</string>
+    <string name="home_permissions_grant">تفعيل</string>
+    <string name="perm_vpn_title">صلاحية الـ VPN</string>
+    <string name="perm_vpn_desc">ضرورية لحجب الإنترنت عن التطبيقات في الخلفية محلياً</string>
+    <string name="perm_usage_title">صلاحية مراقبة التطبيقات</string>
+    <string name="perm_usage_desc">للتعرف على التطبيق المفتوح حالياً والسماح له وحده بالإنترنت</string>
+    <string name="perm_notifications_title">صلاحية الإشعارات</string>
+    <string name="perm_notifications_desc">لعرض حالة الاتصال والتطبيق المسموح في شريط الإشعارات</string>
+    <string name="perm_battery_title">استثناء البطارية</string>
+    <string name="perm_battery_desc">أساسية لأجهزة OnePlus لمنع إيقاف الخدمة في الخلفية</string>
+
+    <!-- Whitelist screen -->
+    <string name="whitelist_title">التطبيقات المستثناة</string>
+    <string name="whitelist_subtitle">كل التطبيقات محجوبة افتراضياً عند الخروج منها إلا ما تستثنيه هنا</string>
+    <string name="whitelist_search_placeholder">ابحث عن تطبيق…</string>
+    <string name="whitelist_empty_search">لا توجد تطبيقات مطابقة للبحث</string>
+    <string name="whitelist_loading">جاري تحميل التطبيقات المثبتة…</string>
+    <string name="whitelist_count_format">مستثنى: %1$d</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_screen_off_title">قطع الإنترنت فور إطفاء الشاشة</string>
+    <string name="settings_screen_off_desc">إيقاف الاتصال عن كل التطبيقات وإيقاف الفحص مؤقتاً لتوفير البطارية</string>
+    <string name="settings_polling_title">سرعة فحص التطبيق الحالي</string>
+    <string name="settings_polling_fast">سريع (500ms)</string>
+    <string name="settings_polling_balanced">متوازن (700ms - مستحسن)</string>
+    <string name="settings_polling_battery">توفير بطارية (1200ms)</string>
+    <string name="settings_oneplus_title">نصيحة لمستخدمي OnePlus (ColorOS / OxygenOS)</string>
+    <string name="settings_oneplus_body">إذا قام النظام بإغلاق FocusNet في الخلفية: افتح شاشة التطبيقات الأخيرة (Recent Apps)، اضغط على قائمة النقاط الثلاث (⋮) أعلى بطاقة FocusNet، ثم اختر "قفل" (Lock) لتثبيت التطبيق في الذاكرة.</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_subtitle_off">متوقف</string>
+    <string name="tile_subtitle_all_blocked">الكل محجوب</string>
+</resources>
